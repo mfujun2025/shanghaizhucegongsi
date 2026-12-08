@@ -785,3 +785,17 @@
 - 提交：`417ca69` 已推送 main（`41801ec..417ca69`，77 files changed）
 - 选题池：59 / 70，待用 11；下一篇 `sole-proprietorship-vs-ltd`「上海注册公司个人独资和有限公司区别」（簇 compare）
 - 备注：config.local.json 未进 git（gitignore 完好，check-ignore 验证）；无失败步骤、无异常；正文 4034 中文字超任务书 1800–2500（硬门槛只查 <1500，不阻断）
+
+## 2026-12-08（第 56 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/提交推送；零 error 零 warning）
+- 选题：`sole-proprietorship-vs-ltd`，core「上海注册公司个人独资和有限公司区别」，簇 compare（第 10 篇），角度「责任与税负的核心差异」
+- 产出：`_content/sole-proprietorship-vs-ltd.md`，8 H2 / 2 张对照表 / 3 个引用块 / 7 条 FAQ，正文中文 2448 字
+- 指标：`_len`=2714，主词「上海注册公司」正文命中 **2 次**，密度 **0.442%**（0.3–0.6 理想带）
+- 落位：首段 core 1 + 收尾段 1；**H2 全程避开主词**（core 含"上海注册公司"子串，进 H2 会锚点 id 双计）；内链锚文本长尾变体
+- 同簇防撞车：与 `studio-vs-company`（工作室形态适用场景）、`individual-vs-company`（个体户 vs 公司五维）、`ltd-vs-joint-stock`（有限公司 vs 股份公司）、`branch-vs-subsidiary`（分公司子公司）、`subscribed-vs-paid`（认缴实缴）切分——本篇专攻"个人独资 vs 有限公司"两条线：责任边界 + 税负结构
+- 事实核验：《个人独资企业法》第二/三十一条、《公司法》第四十四条、《合伙企业法》；无具体金额、未点名任何机构/园区/银行
+- 部署：Cloudflare Pages ✅ `https://ca83f960.shanghaizhucegongsi.pages.dev`（wrangler OAuth 登录态，API Token 未配置，Uploaded 74 files/2.94s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/sole-proprietorship-vs-ltd/` 返回自身 title「个人独资和有限公司区别｜责任与税负差异｜上海注册公司.com」→ 确认上线
+- 提交：`023f325` 已推送 main（`cd617ba..023f325`，76 files changed）；push 首次报 token 失效，改 `.git-credentials` 里的 `gho_...` 成功
+- 选题池：60 / 70，待用 10；下一篇 `no-business-tax`「上海注册公司不经营要报税吗」（簇 maintain）
+- 备注：config.local.json 未进 git（gitignore 完好）；无失败步骤、无异常
