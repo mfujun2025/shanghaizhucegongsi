@@ -636,6 +636,246 @@
       "slug": "abnormal-list-fix",
       "angle": "异常类型与移除步骤",
       "status": "未用"
+    },
+    {
+      "id": 71,
+      "cluster": "fee",
+      "core": "上海注册公司注销要花多少钱",
+      "slug": "company-deregistration-cost",
+      "angle": "注销环节的刚性成本与可省之处",
+      "status": "未用"
+    },
+    {
+      "id": 72,
+      "cluster": "fee",
+      "core": "上海注册公司代办费包含哪些服务",
+      "slug": "agency-service-scope",
+      "angle": "代办服务边界与另收费项识别",
+      "status": "未用"
+    },
+    {
+      "id": 73,
+      "cluster": "fee",
+      "core": "上海注册公司地址挂靠第二年会涨价吗",
+      "slug": "address-renewal-price",
+      "angle": "首年优惠与续约价的差异识别",
+      "status": "未用"
+    },
+    {
+      "id": 74,
+      "cluster": "fee",
+      "core": "上海注册公司工商年报要收费吗",
+      "slug": "annual-report-fee",
+      "angle": "年报免费但必须做的义务说明",
+      "status": "未用"
+    },
+    {
+      "id": 75,
+      "cluster": "fee",
+      "core": "上海注册公司税务报到要花钱吗",
+      "slug": "tax-registration-fee",
+      "angle": "税务报到环节的成本构成",
+      "status": "未用"
+    },
+    {
+      "id": 76,
+      "cluster": "process",
+      "core": "上海注册公司税务报到怎么办理",
+      "slug": "tax-registration-process",
+      "angle": "税务报到步骤与顺序",
+      "status": "未用"
+    },
+    {
+      "id": 77,
+      "cluster": "process",
+      "core": "上海注册公司社保开户怎么开",
+      "slug": "social-security-open",
+      "angle": "社保开户流程与员工基数",
+      "status": "未用"
+    },
+    {
+      "id": 78,
+      "cluster": "process",
+      "core": "上海注册公司公积金账户怎么开",
+      "slug": "housing-fund-open",
+      "angle": "公积金开户条件与缴存",
+      "status": "未用"
+    },
+    {
+      "id": 79,
+      "cluster": "process",
+      "core": "上海注册公司一网通办实名认证失败怎么办",
+      "slug": "realname-auth-fail",
+      "angle": "认证失败的常见原因与处理",
+      "status": "未用"
+    },
+    {
+      "id": 80,
+      "cluster": "process",
+      "core": "上海注册公司电子营业执照怎么下载",
+      "slug": "e-license-download",
+      "angle": "电子执照获取与使用场景",
+      "status": "未用"
+    },
+    {
+      "id": 81,
+      "cluster": "process",
+      "core": "上海注册公司执照丢了怎么补办",
+      "slug": "license-lost-reissue",
+      "angle": "执照遗失补办流程",
+      "status": "未用"
+    },
+    {
+      "id": 82,
+      "cluster": "material",
+      "core": "上海注册公司章程需要公证吗",
+      "slug": "articles-notarization",
+      "angle": "章程公证的适用情况",
+      "status": "未用"
+    },
+    {
+      "id": 83,
+      "cluster": "material",
+      "core": "上海注册公司股东异地怎么签字",
+      "slug": "shareholder-remote-sign",
+      "angle": "异地股东电子签名操作",
+      "status": "未用"
+    },
+    {
+      "id": 84,
+      "cluster": "material",
+      "core": "上海注册公司监事可以由家人担任吗",
+      "slug": "supervisor-family",
+      "angle": "监事人选的合规要求",
+      "status": "未用"
+    },
+    {
+      "id": 85,
+      "cluster": "material",
+      "core": "上海注册公司注册资本写多少合适",
+      "slug": "capital-how-much",
+      "angle": "按业务规模定注册资本的方法",
+      "status": "未用"
+    },
+    {
+      "id": 86,
+      "cluster": "address",
+      "core": "上海注册公司一址多照有什么风险",
+      "slug": "one-address-multi-license",
+      "angle": "一址多照的合规边界",
+      "status": "未用"
+    },
+    {
+      "id": 87,
+      "cluster": "address",
+      "core": "上海注册公司园区地址能开发票吗",
+      "slug": "park-address-invoice",
+      "angle": "挂靠地址与开票资格的关系",
+      "status": "未用"
+    },
+    {
+      "id": 88,
+      "cluster": "industry",
+      "core": "上海注册建筑公司要什么资质",
+      "slug": "construction-company",
+      "angle": "建筑行业资质要求",
+      "status": "未用"
+    },
+    {
+      "id": 89,
+      "cluster": "industry",
+      "core": "上海注册美容公司要什么条件",
+      "slug": "beauty-company",
+      "angle": "美容行业许可要求",
+      "status": "未用"
+    },
+    {
+      "id": 90,
+      "cluster": "industry",
+      "core": "上海注册宠物公司怎么办理",
+      "slug": "pet-company",
+      "angle": "宠物行业注册要点",
+      "status": "未用"
+    },
+    {
+      "id": 91,
+      "cluster": "industry",
+      "core": "上海注册旅行社要什么资质",
+      "slug": "travel-agency",
+      "angle": "旅行社业务许可要求",
+      "status": "未用"
+    },
+    {
+      "id": 92,
+      "cluster": "industry",
+      "core": "上海注册人力资源公司条件",
+      "slug": "hr-company",
+      "angle": "人力资源服务许可",
+      "status": "未用"
+    },
+    {
+      "id": 93,
+      "cluster": "industry",
+      "core": "上海注册留学中介公司流程",
+      "slug": "study-abroad-agency",
+      "angle": "留学中介资质要求",
+      "status": "未用"
+    },
+    {
+      "id": 94,
+      "cluster": "industry",
+      "core": "上海注册婚庆公司要什么手续",
+      "slug": "wedding-company",
+      "angle": "婚庆行业注册要点",
+      "status": "未用"
+    },
+    {
+      "id": 95,
+      "cluster": "compare",
+      "core": "上海注册有限公司和合伙企业区别",
+      "slug": "ltd-vs-partnership",
+      "angle": "公司制与合伙制的责任差异",
+      "status": "未用"
+    },
+    {
+      "id": 96,
+      "cluster": "compare",
+      "core": "上海注册分公司和总公司什么关系",
+      "slug": "branch-vs-head-office",
+      "angle": "分公司法律地位与责任",
+      "status": "未用"
+    },
+    {
+      "id": 97,
+      "cluster": "maintain",
+      "core": "上海注册公司后员工社保怎么交",
+      "slug": "employee-social-security",
+      "angle": "社保开户后的员工参保操作",
+      "status": "未用"
+    },
+    {
+      "id": 98,
+      "cluster": "maintain",
+      "core": "上海注册公司商标怎么注册",
+      "slug": "trademark-registration",
+      "angle": "商标注册与公司名的关系",
+      "status": "未用"
+    },
+    {
+      "id": 99,
+      "cluster": "maintain",
+      "core": "上海注册公司法人变更后银行账户要改吗",
+      "slug": "legal-person-change-bank",
+      "angle": "法人变更后的账户信息更新",
+      "status": "未用"
+    },
+    {
+      "id": 100,
+      "cluster": "maintain",
+      "core": "上海注册公司税控设备怎么申领",
+      "slug": "tax-control-device",
+      "angle": "税控设备申领与使用",
+      "status": "未用"
     }
   ]
 }
