@@ -815,3 +815,18 @@
   → **待老孟处理**：登录 GitHub → Settings → Emails 完成邮箱验证，或提供新 token；本地 commit e608685 完好，验证后 `git push origin HEAD` 即可
 - 选题池：61 / 70，待用 9；下一篇待 `daily_publish.py next` 输出
 - 备注：config.local.json 未进 git（gitignore 完好）；部署与线上不受 push 失败影响，文章已上线
+
+## 2026-12-09（第 58 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`company-deregistration`，core「上海注册公司怎么注销」，簇 maintain（第 2 篇），角度「注销流程与简易注销条件」
+- 产出：`_content/company-deregistration.md`，7 个 H2，2 张表（一般 vs 简易注销对照 / 清算清偿顺序），4 个引用块，7 条 FAQ，正文中文约 2100 字
+- 指标：`_len`=3094，主词「上海注册公司」正文命中 **3 次**，密度 **0.582%**（0.3–0.6 理想带）；seo_title 15 / desc 66 合规
+- 落位：首段 core 1 + 收尾段 1 + FAQ 首问 core 1；**H2 全程避开主词**（core 含主词子串，进 H2 会锚点 id 双计）；内链 no-business-tax / annual-cost / zhuce-company-fee-amount，锚文本均长尾变体
+- 定稿：初稿 3 次 0.707%（超 0.6% 上限）→ 补清偿顺序表 + 材料清单段 + 异议处理段 + 名下资产段 → `_len` 3094 / 0.582%
+- 同簇防撞车：与 `no-business-tax`（报税义务与零申报）切分——本篇专讲注销两条路（一般五步清算 / 简易承诺+公示），不重复申报义务内容
+- 事实口径：《公司法》232/235 条（清算组由董事组成）、《市场主体登记管理条例》32/33/34 条（清税证明前置、简易注销三条件、20 日公示）；政策数值一律引导电子税务局/12366/登记机关
+- 部署：Cloudflare Pages ✅ `https://f5f79ee7.shanghaizhucegongsi.pages.dev`（wrangler OAuth，Uploaded 5 files/76 already）
+- 线上核验（比对 title 而非状态码）：pages.dev 与主域 `/articles/company-deregistration/` 均返回自身 title「上海注册公司怎么注销｜注销流程拆解｜上海注册公司.com」→ 确认上线
+- 提交：`f854a55` 已推送 main（`5d46e04..f854a55`，8 files changed）；push 本次成功（上次 12-08 的邮箱验证 403 限制未再出现）
+- 选题池：62 / 70，待用 8；下一篇待 `daily_publish.py next` 输出
+- 备注：config.local.json 未进 git（gitignore 完好，check-ignore 验证）；无失败步骤、无异常
