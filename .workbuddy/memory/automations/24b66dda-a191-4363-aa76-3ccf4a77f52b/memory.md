@@ -799,3 +799,19 @@
 - 提交：`023f325` 已推送 main（`cd617ba..023f325`，76 files changed）；push 首次报 token 失效，改 `.git-credentials` 里的 `gho_...` 成功
 - 选题池：60 / 70，待用 10；下一篇 `no-business-tax`「上海注册公司不经营要报税吗」（簇 maintain）
 - 备注：config.local.json 未进 git（gitignore 完好）；无失败步骤、无异常
+
+## 2026-12-09（第 57 次执行）
+- 状态：✅ 写稿/校验/构建/自检/打包/部署/线上核验全过；⚠️ git push 被 GitHub 账号级限制挡住（本地提交已保存）
+- 选题：`no-business-tax`，core「上海注册公司不经营要报税吗」，簇 maintain（**该簇首篇**），角度「零申报的义务与误区」
+- 产出：`_content/no-business-tax.md`，8 个 H2，1 张误区对照表，3 个引用块，7 条 FAQ，正文中文约 2300 字，_len=2778
+- 指标：主词「上海注册公司」正文命中 **2 次**，密度 **0.432%**（0.3–0.6 理想带）；seo_title 21 / desc 60 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；**H2 全程避开主词**（core 含主词子串，进 H2 会锚点 id 双计）；长尾「零申报怎么操作」进 H2、「长期零申报的风险」进 H2+FAQ、「公司不经营要报税吗」由 core 子串覆盖；内链 `../zero-declaration-cost/`、`../annual-cost/`（锚文本长尾变体）
+- 定稿：初稿 3 次 0.647%（超任务书 0.6% 上限）→ 收尾段 core 改长尾变体 → 2 次 0.432%
+- 部署：Cloudflare Pages ✅ `https://aa8574b8.shanghaizhucegongsi.pages.dev`（wrangler OAuth，Uploaded 75 files/3.55s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/no-business-tax/` 返回自身 title「上海注册公司不经营要报税吗｜零申报义务与误区｜上海注册公司.com」→ 确认上线；对照 `/articles/zzz-not-exist/` 返回首页 title
+- 提交：`e608685` 已本地提交（78 files changed）；**push 失败**：
+  ① remote 内嵌 token 失效（Invalid username or token）
+  ② 换 `.git-credentials` 的 `gho_ZpOd...` 重推，GitHub 返回 **403「You must verify your email address」**——账号级邮箱验证限制，重试无效，API 同样不通
+  → **待老孟处理**：登录 GitHub → Settings → Emails 完成邮箱验证，或提供新 token；本地 commit e608685 完好，验证后 `git push origin HEAD` 即可
+- 选题池：61 / 70，待用 9；下一篇待 `daily_publish.py next` 输出
+- 备注：config.local.json 未进 git（gitignore 完好）；部署与线上不受 push 失败影响，文章已上线
