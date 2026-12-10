@@ -829,4 +829,17 @@
 - 线上核验（比对 title 而非状态码）：pages.dev 与主域 `/articles/company-deregistration/` 均返回自身 title「上海注册公司怎么注销｜注销流程拆解｜上海注册公司.com」→ 确认上线
 - 提交：`f854a55` 已推送 main（`5d46e04..f854a55`，8 files changed）；push 本次成功（上次 12-08 的邮箱验证 403 限制未再出现）
 - 选题池：62 / 70，待用 8；下一篇待 `daily_publish.py next` 输出
+
+## 2026-12-10（第 59 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`annual-report`，core「上海注册公司工商年报怎么报」，簇 maintain（第 3 篇），角度「年报的时间节点与填报要点」
+- 产出：`_content/annual-report.md`，8 个 H2（全程避开主词），2 张对照表，4 个引用块，7 条 FAQ，正文中文约 2300 字
+- 指标：`_len`=3126，主词「上海注册公司」正文命中 **2 次**，密度 **0.384%**（0.3–0.6 理想带）；seo_title 16 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；内链 annual-cost / no-business-tax，锚文本长尾变体
+- 一次踩坑：初稿内链写成绝对路径 `/articles/...`，自检报死链中止 → 改相对路径 `../` 后重跑通过（老坑复发，已再确认）
+- 部署：Cloudflare Pages ✅ `https://014e14ee.shanghaizhucegongsi.pages.dev`（wrangler OAuth，Uploaded 77 files/3.59s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/annual-report/` 返回自身 title「上海公司工商年报怎么报｜时间节点与填报要点｜上海注册公司.com」→ 确认上线
+- 提交：`e9c7512` 已推送 main（`f854a55..e9c7512`）
+- 选题池：62 / 100，待用 38；下一篇待 `daily_publish.py next` 输出
+- 备注：config.local.json 未进 git（gitignore 完好，grep 验证）；无失败步骤
 - 备注：config.local.json 未进 git（gitignore 完好，check-ignore 验证）；无失败步骤、无异常
