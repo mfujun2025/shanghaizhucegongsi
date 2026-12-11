@@ -843,3 +843,17 @@
 - 选题池：62 / 100，待用 38；下一篇待 `daily_publish.py next` 输出
 - 备注：config.local.json 未进 git（gitignore 完好，grep 验证）；无失败步骤
 - 备注：config.local.json 未进 git（gitignore 完好，check-ignore 验证）；无失败步骤、无异常
+
+## 2026-12-11（第 60 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`long-term-inactive`，core「上海注册公司长期不经营会怎样」，簇 maintain（第 4 篇），角度「异常名录的成因与解除方法」
+- 产出：`_content/long-term-inactive.md`，8 个 H2（全程避开主词），2 张对照表，3 个引用块，7 条 FAQ，正文中文约 2100 字
+- 指标：`_len`=3047，主词「上海注册公司」正文命中 **2 次**，密度 **0.394%**（0.3–0.6 理想带）；seo_title 16 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；H2 避开主词；内链 `../company-deregistration/`（锚文本「注销专文」）
+- 同簇防撞车：与 `no-business-tax`（报税义务）、`company-deregistration`（注销流程）、`annual-report`（年报填报）切分——本篇专讲"不经营→异常名录→吊销"的后果链与解除路径
+- 事实口径（联网核验官方原文）：条例 2024 修订版第十八条新增「连续 2 年未报年报+未改正+登记住所无法联系→吊销营业执照」；办法 2025 修订版（总局令第 101 号）更名重排，旧的"满 3 年转严重违法名单"条款已不存在，现行严重失信路径为弄虚作假情形
+- 部署：Cloudflare Pages ✅ `https://3833a86d.shanghaizhucegongsi.pages.dev`（wrangler OAuth，Uploaded 78 files/3.23s）
+- 线上核验（比对 title 而非状态码）：主域 `/articles/long-term-inactive/` 返回自身 title「长期不经营会怎样｜异常名录与吊销后果｜上海注册公司.com」→ 确认上线
+- 提交：`13b9008` 已推送 main（`e9c7512..13b9008`，82 files changed）；config.local.json check-ignore 验证未进 git
+- 选题池：63 / 100，待用 37；下一篇待 `daily_publish.py next` 输出
+- 备注：无失败步骤、无异常
