@@ -857,3 +857,31 @@
 - 提交：`13b9008` 已推送 main（`e9c7512..13b9008`，82 files changed）；config.local.json check-ignore 验证未进 git
 - 选题池：63 / 100，待用 37；下一篇待 `daily_publish.py next` 输出
 - 备注：无失败步骤、无异常
+
+## 2026-12-12（第 65 次执行）
+- 状态：✅ 发布成功；⚠️ git push 三次失败（沙箱网络），本地提交 b931116 已保留待推送（本次已补推）
+- 选题：`change-legal-person`，core「上海公司怎么变更法人」，簇 maintain（第 5 篇），角度「变更流程与所需材料」
+- 产出：`_content/change-legal-person.md`，7 个 H2，1 张对照表，4 个引用块，7 条 FAQ
+- 指标：`_len`=2461，中文字 2308，主词正文命中 **2 次**，密度 **0.488%**（0.3–0.6 理想带）
+- 落位：首段 1 + 收尾段 1；H2 全程避开核心词，内链锚文本用长尾变体（章程怎么写）
+- 同簇防撞车：与年报/注销/长期不经营/不经营报税四篇切分——本篇只讲「变更法定代表人这件事本身的决议、资格、材料、同步四环」
+- 部署：Cloudflare Pages ✅ `https://5ef1fff1.shanghaizhucegongsi.pages.dev`（wrangler OAuth 登录态）
+- 线上核验（比对 title）：pages.dev 与主域 `/articles/change-legal-person/` 均返回自身 title → 确认上线
+- 提交：`b931116` 本地提交成功（83 files changed）；git push 曾失败（网络），本次随 66 次执行一并补推
+- 选题池：65 / 100，待用 35；下一篇 `equity-transfer`「上海公司股权转让怎么办理」
+- 备注：config.local.json 未进入暂存区（gitignore 完好）；无校验 error/warning
+
+## 2026-12-13（第 66 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`equity-transfer`，core「上海公司股权转让怎么办理」，簇 maintain（第 6 篇），角度「转让流程与税务处理」
+- 产出：`_content/equity-transfer.md`，7 个 H2，2 张对照表，3 个引用块，7 条 FAQ，正文中文约 2700 字
+- 指标：`_len`=2926，主词「上海注册公司」正文命中 **2 次**，密度 **0.410%**（0.3–0.6 理想带）；seo_title 17 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；**H2 全程避开主词**；内链锚文本长尾变体
+- 定稿：初稿主词仅 1 次 0.205%（低于 0.3% 下限）→ FAQ 首问改「上海注册公司股权转让怎么办理」→ 2 次 0.410%
+- 同簇防撞车：与年报/注销/长期不经营/报税/变更法人五篇切分——本篇专讲「股权转让本身的协议、优先购买权、出资义务归属、工商与税务四环」
+- 事实口径：新《公司法》84 条（对外转让改"书面通知+优先购买权"，取消过半数同意前置）、88 条（认缴未实缴股权受让人担责、转让人补充责任）、86 条（变更登记）；个税按财产转让所得、受让方扣缴义务；政策数值一律引导登记机关/税务机关/12366
+- 部署：Cloudflare Pages ✅ `https://57325e83.shanghaizhucegongsi.pages.dev`（wrangler OAuth 登录态，Uploaded 80 files/4.09s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/equity-transfer/` 返回自身 title「上海公司股权转让怎么办理｜流程与税务拆解｜上海注册公司.com」；`/articles/zzz-not-exist/` 返回首页 title → 确认上线
+- 提交：本地提交成功并推送 main；config.local.json check-ignore 验证未进 git
+- 选题池：66 / 100，待用 34；下一篇待 `daily_publish.py next` 输出
+- 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常（shijian/wangshang/women/yinhang 非文章页，不设下限）
