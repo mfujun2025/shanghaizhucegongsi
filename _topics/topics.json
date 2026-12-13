@@ -616,7 +616,8 @@
       "core": "上海注册公司怎么开对公账户",
       "slug": "corporate-account",
       "angle": "开户难度与准备要点",
-      "status": "未用"
+      "status": "已用",
+      "used_date": "2026-12-14"
     },
     {
       "id": 68,
@@ -881,6 +882,276 @@
       "slug": "tax-control-device",
       "angle": "税控设备申领与使用",
       "status": "未用"
+    },
+    {
+      "id": 101,
+      "cluster": "process",
+      "core": "上海注册公司注册完成后第一年要做什么",
+      "slug": "first-year-checklist",
+      "angle": "拿到执照后的必办事项清单+时间轴",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 102,
+      "cluster": "process",
+      "core": "上海注册公司刻章备案怎么办理",
+      "slug": "seal-filing",
+      "angle": "刻章类型+备案流程+免费刻章政策去哪查",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 103,
+      "cluster": "process",
+      "core": "上海注册公司税种有哪些",
+      "slug": "tax-types",
+      "angle": "常见税种拆解+小规模与一般人适用差异",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 104,
+      "cluster": "process",
+      "core": "上海注册公司工商变更怎么办理",
+      "slug": "business-change-overview",
+      "angle": "变更类型总览+材料清单+办理入口",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 105,
+      "cluster": "process",
+      "core": "上海注册公司股权出质怎么办理",
+      "slug": "equity-pledge",
+      "angle": "股权出质登记流程+融资场景判断",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 106,
+      "cluster": "process",
+      "core": "上海注册公司注册地址租赁合同要注意什么",
+      "slug": "lease-contract-notes",
+      "angle": "租赁合同关键条款+地址证明效力",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 107,
+      "cluster": "fee",
+      "core": "上海注册公司注册后每年隐性成本有哪些",
+      "slug": "hidden-annual-costs",
+      "angle": "记账报税/社保/地址续费的成本构成拆解",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 108,
+      "cluster": "fee",
+      "core": "上海注册公司代理记账价格怎么选",
+      "slug": "bookkeeping-price",
+      "angle": "价格区间判断方法+服务内容对比",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 109,
+      "cluster": "fee",
+      "core": "上海注册公司不注销会有什么后果",
+      "slug": "no-deregistration-risk",
+      "angle": "不注销的法律后果+征信影响+处理路径",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 110,
+      "cluster": "fee",
+      "core": "上海注册公司地址挂靠年费包含什么",
+      "slug": "address-annual-fee-scope",
+      "angle": "年费构成拆解+续约谈判要点",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 111,
+      "cluster": "maintain",
+      "core": "上海注册公司税务申报期限是什么时候",
+      "slug": "tax-deadline",
+      "angle": "各税种申报期限+逾期后果+提醒方法",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 112,
+      "cluster": "maintain",
+      "core": "上海注册公司地址异常怎么解除",
+      "slug": "address-exception-fix",
+      "angle": "异常名录成因+移出流程+所需材料",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 113,
+      "cluster": "maintain",
+      "core": "上海注册公司信用受损怎么修复",
+      "slug": "credit-repair",
+      "angle": "信用修复路径+修复周期+预防措施",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 114,
+      "cluster": "maintain",
+      "core": "上海注册公司税务非正常户怎么处理",
+      "slug": "tax-abnormal-handling",
+      "angle": "非正常户成因+解除流程+影响",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 115,
+      "cluster": "maintain",
+      "core": "上海注册公司经营范围变更怎么办理",
+      "slug": "scope-change",
+      "angle": "变更情形+材料+一网通办操作",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 116,
+      "cluster": "maintain",
+      "core": "上海注册公司开票怎么操作",
+      "slug": "invoicing-operation",
+      "angle": "开票流程+税控设备+开票额度",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 117,
+      "cluster": "maintain",
+      "core": "上海注册公司社保基数怎么定",
+      "slug": "social-security-base",
+      "angle": "基数核定规则+上下限+员工影响",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 118,
+      "cluster": "maintain",
+      "core": "上海注册公司代理记账和自己记账哪个好",
+      "slug": "bookkeeping-self-vs-agency",
+      "angle": "两种模式成本与风险对比+判断方法",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 119,
+      "cluster": "address",
+      "core": "上海注册公司免费注册地址有哪些",
+      "slug": "free-register-address",
+      "angle": "集中登记地等政策+适用行业+局限",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 120,
+      "cluster": "address",
+      "core": "上海注册公司挂靠地址被查后怎么办",
+      "slug": "address-check-fallback",
+      "angle": "被查情形+整改路径+风险边界",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 121,
+      "cluster": "industry",
+      "core": "上海注册广告公司要什么条件",
+      "slug": "ad-company-conditions",
+      "angle": "广告行业准入+经营范围+资质",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 122,
+      "cluster": "industry",
+      "core": "上海注册家政公司流程",
+      "slug": "housekeeping-company",
+      "angle": "家政行业注册条件+人员要求",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 123,
+      "cluster": "industry",
+      "core": "上海注册影楼工作室条件",
+      "slug": "photo-studio",
+      "angle": "影楼注册+文化许可边界",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 124,
+      "cluster": "industry",
+      "core": "上海注册健身房要什么手续",
+      "slug": "gym-company",
+      "angle": "健身行业注册+高危项目许可",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 125,
+      "cluster": "industry",
+      "core": "上海注册烘焙店要什么资质",
+      "slug": "bakery-shop",
+      "angle": "食品经营许可+门店注册流程",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 126,
+      "cluster": "industry",
+      "core": "上海注册招标代理公司条件",
+      "slug": "bidding-agency",
+      "angle": "招标代理资质+人员要求+流程",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 127,
+      "cluster": "compare",
+      "core": "外地人在上海注册公司需要什么条件",
+      "slug": "non-shanghai-register",
+      "angle": "外地户籍注册条件+居住证要求+流程",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 128,
+      "cluster": "compare",
+      "core": "上海注册公司一人公司和普通有限公司区别",
+      "slug": "one-person-vs-ltd",
+      "angle": "一人公司责任边界+财务要求对比",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 129,
+      "cluster": "compare",
+      "core": "上海注册公司个体工商户升级公司流程",
+      "slug": "sole-to-ltd-upgrade",
+      "angle": "升级流程+税务衔接+注意事项",
+      "status": "待用",
+      "used_date": null
+    },
+    {
+      "id": 130,
+      "cluster": "material",
+      "core": "上海注册公司注册地址需要租多久",
+      "slug": "address-lease-duration",
+      "angle": "租期要求+短租风险+续租安排",
+      "status": "待用",
+      "used_date": null
     }
   ]
 }
