@@ -885,3 +885,17 @@
 - 提交：本地提交成功并推送 main；config.local.json check-ignore 验证未进 git
 - 选题池：66 / 100，待用 34；下一篇待 `daily_publish.py next` 输出
 - 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常（shijian/wangshang/women/yinhang 非文章页，不设下限）
+
+## 2026-12-14（第 67 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`corporate-account`，core「上海注册公司怎么开对公账户」，簇 maintain（第 7 篇），角度「开户难度与准备要点」
+- 产出：`_content/corporate-account.md`，7 个 H2，2 张对照表，3 个引用块，7 条 FAQ，正文中文约 2300 字
+- 指标：`_len`=3066，主词「上海注册公司」正文命中 **2 次**，密度 **0.391%**（0.3–0.6 理想带）；seo_title 16 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；**H2 全程避开主词**（core 含主词子串，进 H2 会锚点 id 双计）；内链未用（同簇均为流程类无强关联）
+- 同簇防撞车：与年报/注销/长期不经营/报税/变更法人/股权转让六篇切分——本篇专讲「银行开户审核四查（地址/经营/配合度/用途）+材料清单+被拒情形+成功率四要点」，不重复费用内容（费用已由 bank-account-fee 覆盖）
+- 事实口径：人民银行《人民币银行结算账户管理办法》四类账户（基本/一般/专用户/临时户）、基本户唯一；政策数值引导银行预约电话/网点柜台
+- 部署：Cloudflare Pages ✅ `https://233686ca.shanghaizhucegongsi.pages.dev`（本次 config.local.json 的 API Token 生效，Uploaded 81 files/2.69s）
+- 线上核验（比对 title 而非状态码）：pages.dev 与主域 `/articles/corporate-account/` 均返回自身 title「上海注册公司怎么开对公账户｜开户难度与准备要点｜上海注册公司.com」→ 确认上线
+- 提交：`eea89a3` 已推送 main（`d612a76..eea89a3`）；本地与远端 HEAD 一致；config.local.json check-ignore 验证未进 git
+- 选题池：67 / 100，待用 33；下一篇待 `daily_publish.py next` 输出
+- 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常

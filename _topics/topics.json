@@ -625,7 +625,8 @@
       "core": "上海公司发票怎么申请",
       "slug": "invoice-apply",
       "angle": "发票申领流程与类型选择",
-      "status": "未用"
+      "status": "已用",
+      "used_date": "2026-12-15"
     },
     {
       "id": 69,
