@@ -899,3 +899,17 @@
 - 提交：`eea89a3` 已推送 main（`d612a76..eea89a3`）；本地与远端 HEAD 一致；config.local.json check-ignore 验证未进 git
 - 选题池：67 / 100，待用 33；下一篇待 `daily_publish.py next` 输出
 - 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常
+
+## 2026-12-15（第 68 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`invoice-apply`，core「上海公司发票怎么申请」，簇 maintain（第 8 篇），角度「发票申领流程与类型选择」
+- 产出：`_content/invoice-apply.md`，7 个 H2，1 张对照表，2 个引用块，7 条 FAQ，正文中文约 2375 字
+- 指标：`_len`=2665，主词「上海注册公司」正文命中 **2 次**，密度 **0.450%**（0.3–0.6 理想带）；seo_title 20 / desc 66 合规
+- 落位：首段 core 1 + H2「申领流程」主词 1；**其余 H2 避开主词**；内链未用
+- 同簇防撞车：与年报/注销/长期不经营/报税/变更法人/股权转让/对公账户七篇切分——本篇专讲「票种核定 + 发票类型（专票/普票/数电票）+ 最高开票限额 + 数电票授信」，不重复报税内容（报税已由 no-business-tax/zero-declaration-cost 覆盖）
+- 事实口径：数电票（全面数字化电子发票）无需领用、系统授信额度；票种核定看经营范围/限额/纳税人类型；申领本身不收费；政策数值引导电子税务局模块/12366
+- 部署：Cloudflare Pages ✅ `https://a7d4c734.shanghaizhucegongsi.pages.dev`（config.local.json API Token 生效，Uploaded 82 files/4.26s）
+- 线上核验（比对 title）：pages.dev 与主域 `/articles/invoice-apply/` 均返回自身 title「上海公司发票怎么申请｜申领流程与类型选择｜上海注册公司.com」→ 确认上线
+- 提交：`282dc2e` 已推送 main（`eea89a3..282dc2e`）；config.local.json check-ignore 验证未进 git
+- 选题池：68 / 130，待用 62
+- 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常
