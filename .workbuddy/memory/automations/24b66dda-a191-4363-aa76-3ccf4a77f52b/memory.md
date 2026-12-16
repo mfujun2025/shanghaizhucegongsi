@@ -913,3 +913,17 @@
 - 提交：`282dc2e` 已推送 main（`eea89a3..282dc2e`）；config.local.json check-ignore 验证未进 git
 - 选题池：68 / 130，待用 62
 - 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常
+
+## 2026-12-16（第 69 次执行）
+- 状态：✅ 全流程通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`first-tax-filing`，core「上海注册公司后多久要报税」，簇 maintain（第 9 篇），角度「首次报税的时间要求」
+- 产出：`_content/first-tax-filing.md`，6 个 H2，2 张对照表，1 个引用块，7 条 FAQ，正文中文约 1800 字
+- 指标：`_len`=2491，主词「上海注册公司」正文命中 **2 次**，密度 **0.482%**（0.3–0.6 理想带）；seo_title 17 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；**H2 全程避开主词**；无内链（同簇均为流程类，无强关联）
+- 同簇防撞车：与年报/变更法人/注销/对公账户/股权转让/发票/长期不经营/不经营报税八篇切分——本篇专讲「时间线」（触发点→周期→截止日期→逾期后果→准备清单），不重复义务与零申报内容（已由 no-business-tax / zero-declaration-cost 覆盖）
+- 事实口径：《税收征收管理法》第二十五条申报义务；征收期顺延以税务机关公告为准；政策数值引导电子税务局/12366
+- 部署：Cloudflare Pages ✅ `https://884d47e7.shanghaizhucegongsi.pages.dev`（config.local.json API Token 生效，Uploaded 83 files/3.40s）
+- 线上核验（比对 title）：pages.dev 与主域 `/articles/first-tax-filing/` 均返回自身 title「上海注册公司后多久要报税｜首次申报时间线｜上海注册公司.com」→ 确认上线
+- 提交：`472b65a` 已推送 main（`282dc2e..472b65a`）；config.local.json check-ignore 验证未进 git
+- 选题池：69 / 130，待用 61
+- 备注：git push 首次连接被重置（Recv failure），重试一次成功，属瞬时网络问题；自检报 4 个导航页字数偏低属正常
