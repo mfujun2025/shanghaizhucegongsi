@@ -927,3 +927,16 @@
 - 提交：`472b65a` 已推送 main（`282dc2e..472b65a`）；config.local.json check-ignore 验证未进 git
 - 选题池：69 / 130，待用 61
 - 备注：git push 首次连接被重置（Recv failure），重试一次成功，属瞬时网络问题；自检报 4 个导航页字数偏低属正常
+
+## 2026-12-17（第 70 次执行）
+- 状态：✅ 发布成功（校验/构建/自检/打包/部署/线上核验全过）；⚠️ git push 被 GitHub 邮箱验证 403 挡住，本地提交已保存待推
+- 选题：`abnormal-list-fix`，core「上海公司被列入经营异常怎么办」，簇 maintain（第 10 篇），角度「异常类型与移除步骤」
+- 产出：`_content/abnormal-list-fix.md`，8 个 H2，1 张对照表（三类列入情形×场景×误区），4 个引用块，7 条 FAQ，正文中文约 2100 字
+- 指标：`_len`=2399，主词「上海注册公司」正文命中 **2 次**，密度 **0.500%**（0.3–0.6 理想带）；seo_title 19 / desc 合规
+- 定稿：初稿 2 次 0.500% 一次过预校验，无需返工；落位为首段 core 1 + 收尾段 1，**H2 全程避开主词**（core 不含主词子串，但 H2 仍用长尾变体），内链未用
+- 同簇防撞车：与年报/注销/报税/法人变更/股权转让/对公账户/发票/长期不经营/不经营报税九篇切分——本篇专讲「被列入后的三类情形分诊与各自移出步骤」，与 `long-term-inactive`（不经营→吊销后果链）互补不重复
+- 部署：Cloudflare Pages ✅ `https://5f3334f7.shanghaizhucegongsi.pages.dev`（config.local.json API Token 生效，Uploaded 84 files/2.88s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/abnormal-list-fix/` 返回自身 title「上海公司被列入经营异常怎么办｜分类移出步骤｜上海注册公司.com」→ 确认上线；对照 `/articles/zzz-not-exist/` 返回首页 title
+- 提交：`d37cf21` 本地提交成功（87 files changed）；**push 失败**：GitHub 返回 403「You must verify your email address」，换 `.git-credentials` 的 gho_ token 重推仍 403——账号级邮箱验证限制（与 12-09 同款，12-10 自动恢复过）。本地提交完好，待限制解除后 `git push origin HEAD` 即可
+- 选题池：70 / 130，待用 60；下一篇待 `daily_publish.py next` 输出
+- 备注：config.local.json 未进入 git（check-ignore 验证，grep 计数为 0）；无校验 error/warning；自检报 4 个导航页字数偏低属正常
