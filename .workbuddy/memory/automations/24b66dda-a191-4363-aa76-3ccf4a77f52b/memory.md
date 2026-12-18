@@ -940,3 +940,16 @@
 - 提交：`d37cf21` 本地提交成功（87 files changed）；**push 失败**：GitHub 返回 403「You must verify your email address」，换 `.git-credentials` 的 gho_ token 重推仍 403——账号级邮箱验证限制（与 12-09 同款，12-10 自动恢复过）。本地提交完好，待限制解除后 `git push origin HEAD` 即可
 - 选题池：70 / 130，待用 60；下一篇待 `daily_publish.py next` 输出
 - 备注：config.local.json 未进入 git（check-ignore 验证，grep 计数为 0）；无校验 error/warning；自检报 4 个导航页字数偏低属正常
+
+## 2026-12-18（第 71 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`company-deregistration-cost`，core「上海注册公司注销要花多少钱」，簇 fee（第 2 篇），角度「注销环节的刚性成本与可省之处」
+- 产出：`_content/company-deregistration-cost.md`，8 个 H2，2 张对照表（税务尾巴情形 / 一般 vs 简易注销），4 个引用块，7 条 FAQ，正文中文约 2100 字
+- 指标：`_len`=3060，主词「上海注册公司」正文命中 **3 次**，密度 **0.588%**（0.3–0.6 理想带）；seo_title 16 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1 + 收尾「上海注册公司怎么注销」内链前句 1；**H2 全程避开主词**（core 含主词子串，进 H2 会锚点 id 双计）；内链 `../company-deregistration/`（锚文本为长尾「上海注册公司怎么注销」——注意该链接文本本身含主词但属收尾段自然行文，计入 3 次之一）
+- 同簇防撞车：与 fee 簇 9 篇旧文（注册各环节费用）切分；与 maintain 簇 `company-deregistration`（注销流程）切分——本篇只讲「钱」：税务卡点/清算刚性/服务费/收尾四块 + 算总账公式 + 五问，不重复流程内容
+- 部署：Cloudflare Pages ✅ `https://0b7b8e0d.shanghaizhucegongsi.pages.dev`（API Token 生效，Uploaded 85 files/2.84s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/company-deregistration-cost/` 返回自身 title「上海注册公司注销要花多少钱｜成本构成拆解｜上海注册公司.com」；对照 `/articles/zzz-not-exist/` 返回首页 title → 确认上线
+- 提交：`323ab1d` 已推送 main（`472b65a..323ab1d`，88 files changed）
+- 选题池：71 / 130，待用 59；下一篇待 `daily_publish.py next` 输出
+- 备注：config.local.json 未进入 git（check-ignore 验证，grep 计数为 0）；无失败步骤、无异常
