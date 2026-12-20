@@ -953,3 +953,16 @@
 - 提交：`323ab1d` 已推送 main（`472b65a..323ab1d`，88 files changed）
 - 选题池：71 / 130，待用 59；下一篇待 `daily_publish.py next` 输出
 - 备注：config.local.json 未进入 git（check-ignore 验证，grep 计数为 0）；无失败步骤、无异常
+
+## 2026-12-19（第 72 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`agency-service-scope`，core「上海注册公司代办费包含哪些服务」，簇 fee（第 2 篇），角度「代办服务边界与另收费项识别」
+- 产出：`_content/agency-service-scope.md`，8 个 H2（全程避开主词），2 张对照表（代办四件事 / 另收费项识别），4 个引用块，7 条 FAQ，正文中文约 2100 字
+- 指标：`_len`=2610，主词「上海注册公司」正文命中 **2 次**，密度 **0.460%**（0.3–0.6 理想带）；seo_title 20 / desc 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；**H2 全程避开主词**（core 含主词子串，进 H2 会锚点 id 双计）；无内链（同簇均为费用类，无强关联）
+- 同簇防撞车：与 fee 簇 10 篇旧文（各环节费用金额/砍价/免费代办）切分——本篇专讲「服务内容边界：代办费覆盖哪四件事、领照后哪些另算、报价单三个信号」，不重复价格比较内容
+- 部署：Cloudflare Pages ✅ `https://b491f310.shanghaizhucegongsi.pages.dev`（API Token 生效，Uploaded 86 files/3.35s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/agency-service-scope/` 返回自身 title「上海注册公司代办费包含哪些服务｜服务边界拆解｜上海注册公司.com」；对照 `/articles/zzz-not-exist/` 返回首页 title → 确认上线
+- 提交：`9b5a9f1` 已推送 main（`323ab1d..9b5a9f1`，90 files changed）；config.local.json 未进 git（grep 计数 0）
+- 选题池：72 / 130，待用 58；下一篇待 `daily_publish.py next` 输出
+- 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常（shijian/wangshang/women/yinhang 非文章页，不设下限）
