@@ -966,3 +966,17 @@
 - 提交：`9b5a9f1` 已推送 main（`323ab1d..9b5a9f1`，90 files changed）；config.local.json 未进 git（grep 计数 0）
 - 选题池：72 / 130，待用 58；下一篇待 `daily_publish.py next` 输出
 - 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常（shijian/wangshang/women/yinhang 非文章页，不设下限）
+
+## 2026-12-20（第 73 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`address-renewal-price`，core「上海注册公司地址挂靠第二年会涨价吗」，簇 fee（第 3 篇），角度「首年优惠与续约价的差异识别」
+- 产出：`_content/address-renewal-price.md`，8 个 H2（全程避开主词），2 张对照表（四种首年低价类型 / 签约核查清单），7 条 FAQ，文末实体信息与免责声明
+- 指标：`_len`=2864，主词「上海注册公司」正文命中 **2 次**，密度 **0.419%**（0.3–0.6 理想带）；seo_title 19 / desc 70 合规
+- 落位：首段 core 1 + FAQ 首问 core 1；core 命中 H1+首段+FAQ，三组长尾「地址挂靠第二年多少钱/注册地址续费会涨价吗/园区地址首年优惠怎么识别」进 FAQ 与正文；无内链（同簇 fee 篇均为金额类无强关联）
+- 定稿：初稿一次过预校验，无需返工；结构主线：四种首年低价类型辨析 → 报价同口径换算 → 价差三因素 → 合同五项必写 → 三情形应对 → 核查清单 → 两误判
+- 红线遵守：无具体金额、未点名任何园区/服务商/银行、政策类只写"去哪查怎么判断"、免责声明由脚本注入
+- 部署：Cloudflare Pages ✅ `https://d3a7c6c8.shanghaizhucegongsi.pages.dev`（API Token 生效，Uploaded 87 files/18.5s）
+- 线上核验（比对 title 而非状态码）：pages.dev `/articles/address-renewal-price/` 返回自身 title「上海注册公司地址挂靠第二年会涨价吗｜续约价识别｜上海注册公司.com」→ 确认上线
+- 提交：`3cdcaf8` 已推送 main（`9b5a9f1..3cdcaf8`）；config.local.json check-ignore 验证未进 git
+- 选题池：73 / 130，待用 57；下一篇 `annual-report-fee`「上海注册公司工商年报要收费吗」（簇 fee）
+- 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常
