@@ -665,7 +665,20 @@
 - 选题池：49 / 70，待用 21；下一篇待 `daily_publish.py next` 输出
 - 备注：config.local.json 未进入 git 暂存区（gitignore 完好）；无失败步骤、无异常；正文约 3400 中文字（超任务书 1800–2500，但硬门槛只看 <1500，不阻断）
 
-## 2026-11-13（第 47 次执行）
+## 2026-12-21（第 48 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/提交推送；零 error 零 warning）
+- 选题：`annual-report-fee`，core「上海注册公司工商年报要收费吗」，簇 fee（该簇第 14 篇），角度「年报免费但必须做的义务说明」
+- 产出：`_content/annual-report-fee.md`，`_len`=2088，正文中文 ≈1900 字（贴任务书 1800–2500 区间），7 个 H2，3 张表，4 个引用块，6 条 FAQ，文末附依据段
+- 主词「上海注册公司」正文命中 **2 次**，密度 **0.575%**（0.3–0.6 理想带下沿）
+- 落位：首段 1 + 第 7 节「关于具体费用」段 1；**H2 全程避开「上海注册公司」**（用「免费的边界」「免费不等于不花钱」「漏报的代价」「自查清单」「该不该找代理」等），longtail「上海工商年报要多少钱」「上海年报收费吗」进 H2/FAQ；core 命中 H1+首段+FAQ 首问
+- 定稿过程：初稿 3 次/0.853%（偏高）→ 删第 5 节引导句里的 core（改写为「漏报工商年报」）→ 2 次/0.575%
+- 同簇防撞车：与 `annual-report`（工商年报怎么报，maintain 簇）切分——本篇只讲「费用这一面：政府免费、代理市场定价、漏报代价是信用」，开篇即声明与「怎么报」的角度分离；内链 `../annual-cost/`「注册后每年要交什么钱」（锚文本长尾变体）
+- 事实核验：《企业信息公示暂行条例》（国务院令第 654 号）第八/九/十/十一/十二/十七/十八条原文（gov.cn）
+- 部署：Cloudflare Pages ✅ `https://7a1d1379.shanghaizhucegongsi.pages.dev`（wrangler OAuth 登录态，API Token 未配置）
+- 线上核验（比对 title）：pages.dev `/articles/annual-report-fee/` 返回自身 title「上海注册公司工商年报要收费吗｜免费义务拆解｜上海注册公司.com」→ 确认上线
+- 提交：`961d7fc` 已推送 main（`19213af..961d7fc`）；`git ls-remote origin HEAD` 比对一致
+- 选题池：74 / 130，待用 56（`daily_publish.py status` 输出）
+- 备注：config.local.json 未进入 git 暂存区（gitignore 完好）；无失败步骤、无异常
 - 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/提交推送；零 error 零 warning）
 - 选题：`individual-vs-company`，core「上海个体户和公司哪个好」，簇 compare（**该簇首篇**），角度「五维度对比与人群适配」
 - 产出：`_content/individual-vs-company.md`，11 个 H2，2 张对照表（税负结构 / 五维度），多引用块，7 条 FAQ，文末附 MLA 式公开资料
