@@ -1006,3 +1006,17 @@
 - 提交：`9ca965d` 已推送 main（`ad75d8c..9ca965d`，91 files changed）
 - 选题池：75 / 130，待用 55；下一篇 `tax-registration-process`「上海注册公司税务报到怎么办理」（簇 process）
 - 备注：config.local.json 未进 git；自检报 4 个导航页字数偏低属正常
+
+## 2026-12-23（第 75 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`tax-registration-process`，core「上海注册公司税务报到怎么办理」，簇 process（该簇第 11 篇），角度「税务报到步骤与顺序」
+- 产出：`_content/tax-registration-process.md`，8 H2（全程避开主词），3 张对照表，4 个引用块，7 条 FAQ，正文中文约 2000 字
+- 指标：`_len`=2741，主词正文命中 **2 次**，密度 **0.438%**（0.3–0.6 理想带）；seo_title 20 / desc 81（超上限 3 字，仅 warning 不阻断）
+- 落位：首段 core 1 + FAQ 首问 core 1；**H2 全程避开主词**（core 含主词子串，进 H2 会锚点 id 双计）；内链未用（同簇均为流程类，无强关联）
+- 定稿：初稿命中仅 1 次 0.222%（破 0.3% 下限）→ 首段补 1 次自然落位 → 2 次 0.438%
+- 同簇防撞车：与 `tax-registration-fee`（报到成本，fee 簇）、`after-license`（领照后必办清单总纲）、`first-tax-filing`（首次报税时间线）切分——本篇专讲「报到本身的步骤顺序：信息确认→电子税务局报到→税种认定→票种核定→人员与周期设置」，不重复成本/清单/时间线
+- 部署：Cloudflare Pages ✅ `https://c0539bb0.shanghaizhucegongsi.pages.dev`（API Token 生效，Uploaded 90 files/6.27s）
+- 线上核验（比对 title 而非状态码）：主域 `xn--fhq55fzcr6i6s1crya.com/articles/tax-registration-process/` 返回自身 title「上海注册公司税务报到怎么办理｜步骤顺序｜上海注册公司.com」→ 确认上线
+- 提交：`49e55bc` 已推送 main（`9ca965d..49e55bc`，93 files changed）；`git ls-remote` 与本地 HEAD 一致
+- 选题池：75 / 130，待用 55；下一篇待 `daily_publish.py next` 输出
+- 备注：config.local.json 未进 git（check-ignore 验证）；无失败步骤、无异常
