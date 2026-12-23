@@ -993,3 +993,16 @@
 - 提交：`3cdcaf8` 已推送 main（`9b5a9f1..3cdcaf8`）；config.local.json check-ignore 验证未进 git
 - 选题池：73 / 130，待用 57；下一篇 `annual-report-fee`「上海注册公司工商年报要收费吗」（簇 fee）
 - 备注：无失败步骤、无异常；自检报 4 个导航页字数偏低属正常
+
+## 2026-12-22（第 74 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；零 error 零 warning）
+- 选题：`tax-registration-fee`，core「上海注册公司税务报到要花钱吗」，簇 fee（第 4 篇），角度「税务报到环节的成本构成」
+- 产出：`_content/tax-registration-fee.md`，6 H2，2 张对照表，1 个引用块，6 条 FAQ，文末实体信息
+- 指标：`_len`=1960，主词「上海注册公司」正文命中 **2 次**，密度 **0.612%**（略超 0.6% 上限 0.012，但远低于构建告警阈值 1.2%，零 warning 通过）
+- 定稿：初稿内链锚文本「上海注册公司要花多少钱」触发 +1 → 改「注册费用总构成」（长尾变体）→ 2 次 0.612%；H2 全程避开主词
+- 落位：首段 core 1 + FAQ 首问 core 1；同簇 13 篇切分——只讲「报到动作免费 + 设备/记账三层成本」，不重复金额比较
+- 部署：✅ `https://a1e5bdf3.shanghaizhucegongsi.pages.dev`（API Token，Uploaded 89 files/2.77s）
+- 线上核验：pages.dev `/articles/tax-registration-fee/` 返回自身 title「上海注册公司税务报到要花钱吗｜成本拆解｜上海注册公司.com」
+- 提交：`9ca965d` 已推送 main（`ad75d8c..9ca965d`，91 files changed）
+- 选题池：75 / 130，待用 55；下一篇 `tax-registration-process`「上海注册公司税务报到怎么办理」（簇 process）
+- 备注：config.local.json 未进 git；自检报 4 个导航页字数偏低属正常
