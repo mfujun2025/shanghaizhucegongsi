@@ -1046,3 +1046,17 @@
 - 线上核验（比对 title 而非状态码）：pages.dev 与主域 `/articles/housing-fund-open/` 均返回自身 title「上海注册公司公积金账户怎么开｜开户与缴存要点｜上海注册公司.com」；对照 `/articles/zzz-not-exist/` 返回首页 title → 确认上线
 - 提交：见下（本轮一并提交 `.workbuddy/memory/2026-12-24.md` 遗留未跟踪文件）；config.local.json 未进 git（暂存区 grep 计数 0）
 - 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断；正文 2974 字略超任务书 1800–2500 区间（硬门槛只看 <1500）
+
+## 2026-12-27（第 78 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；本篇零 error 零 warning）
+- 选题：`realname-auth-fail`，core「上海注册公司一网通办实名认证失败怎么办」，簇 process（第 14 篇），角度「认证失败的常见原因与处理」
+- 产出：`_content/realname-auth-fail.md`，8 个 H2（全程避开主词），3 张对照表，5 个引用块，6 条 FAQ，文末附 MLA 格式公开资料与「事实与建议的区分」说明
+- 指标：`_len`=3828，中文 2973 字，主词正文命中 **2 次**（首段 core 1 + FAQ 首问 core 1），密度 **0.313%**（0.3–0.6 带内，贴下沿但零告警）；seo_title 20 / desc 68 合规
+- 定稿：初稿 4852 字 / 0.198%（破 0.3% 下限）→ 压缩到 2973 字 / 0.313%，一次过构建校验；再次印证压缩篇幅可抬高密度
+- 同簇防撞车：与 `e-signature`（电子签名操作步骤与失败排查）、`online-apply`（一网通办路径）、`rejected-fix`（提交后驳回）切分——本篇按报错提示语分诊（信息录入/人像比对/手机号三选一/有效期与渠道错配）+ 特殊证件线下救济
+- 事实核验（联网比对官方原文）：《市场主体登记管理条例》第 15 条、《实施细则》第 16 条第 2 款；上海市监局 2024-01-01 新版身份验证通告、自然人与经营主体使用指南、电子签名使用指南及两条咨询答复；蚌埠市监局实名认证告知书、福建省监局 APP 常见问题、全国代理人信息系统问答。全文无具体金额、未点名任何代办机构/园区/银行
+- 部署：Cloudflare Pages ✅ `https://67e2bcaa.shanghaizhucegongsi.pages.dev`（API Token 生效，Uploaded 93 files/4.23s）
+- 线上核验（比对 title 而非状态码）：主域与 pages.dev 的 `/articles/realname-auth-fail/` 均返回自身 title「上海注册公司实名认证失败怎么办｜分类处理｜上海注册公司.com」；对照 `/articles/zzz-not-exist/` 返回首页 title → 确认上线
+- 提交：`8faef8c` 已推送 main（96 files changed；一并提交上一轮遗留的 `.workbuddy/memory/2026-12-26.md`）；config.local.json 未进 git（暂存区计数 0）
+- 选题池：79 / 130，待用 51；下一篇 `e-license-download`「上海注册公司电子营业执照怎么下载」（簇 process）
+- 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
