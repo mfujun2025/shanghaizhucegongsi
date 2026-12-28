@@ -1060,3 +1060,17 @@
 - 提交：`8faef8c` 已推送 main（96 files changed；一并提交上一轮遗留的 `.workbuddy/memory/2026-12-26.md`）；config.local.json 未进 git（暂存区计数 0）
 - 选题池：79 / 130，待用 51；下一篇 `e-license-download`「上海注册公司电子营业执照怎么下载」（簇 process）
 - 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
+
+## 2026-12-28（第 79 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；本篇零 error 零 warning）
+- 选题：`e-license-download`，core「上海注册公司电子营业执照怎么下载」，簇 process（第 15 篇），角度「电子执照获取与使用场景」
+- 产出：`_content/e-license-download.md`，8 H2（全程避开主词），2 张对照表，3 个引用块，7 条 FAQ，文末 MLA 式公开资料与「可验证事实与操作建议的区分」
+- 指标：`_len`=3209，主词正文命中 **2 次**（首段 core 1 + FAQ 首问 core 1），密度 **0.374%**（0.3–0.6 理想带）；中文 2640 字（含 FAQ 与资料）；seo_title 18 / desc 63 合规
+- 定稿：初稿 3525 字/0.273%（破 0.3% 下限）→ 压缩到 2640 字/0.374%（再次印证缩篇幅抬密度）
+- 同簇防撞车：与 `after-license`（领照后必办清单）、`license-wait-time`（执照审核周期）、`realname-auth-fail`（实名认证失败）切分——本篇专讲「电子执照本身怎么下载、谁能首次领、两级授权与出示核验」
+- 事实核验（联网比对官方原文）：《电子营业执照管理办法（试行）》第 2/4/6/15 条、《上海市优化营商环境条例》第 33 条、总局使用手册与常见问题、上海市市场监管局电子营业执照服务专区及 2026 年外籍法定代表人答复、2026-12 全国启用加载企业码新版执照通告。无具体金额、未点名任何代办机构/园区/银行
+- 部署：Cloudflare Pages ✅ `https://946bc7ab.shanghaizhucegongsi.pages.dev`（API Token 生效，Uploaded 94 files/3.23s）
+- 线上核验（比对 title 而非状态码）：主域与 pages.dev 的 `/articles/e-license-download/` 均返回自身 title「电子营业执照怎么下载｜领取与使用场景｜上海注册公司.com」；对照 `/articles/zzz-not-exist/` 返回首页 title → 确认上线
+- 提交：`13c62c5` 已推送 main（98 files changed，含补提交上一轮遗留 `.workbuddy/memory/2026-12-27.md`）；config.local.json 未进 git（check-ignore + 暂存区计数 0）
+- 选题池：80 / 130，待用 50；下一篇 `license-lost-reissue`「上海注册公司执照丢了怎么补办」
+- 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
