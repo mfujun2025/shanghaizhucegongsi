@@ -24,6 +24,7 @@ DEST = os.path.normpath(os.path.join(BASE, "..", "deploy"))
 # 站点根目录下需要上线的单个文件
 ROOT_FILES = [
     "index.html",
+    "404.html",
     "robots.txt",
     "sitemap.xml",
     # Cloudflare Pages 规则：百度验证文件的 200 重写 + .html→目录 301

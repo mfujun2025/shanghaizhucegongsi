@@ -1074,3 +1074,16 @@
 - 提交：`13c62c5` 已推送 main（98 files changed，含补提交上一轮遗留 `.workbuddy/memory/2026-12-27.md`）；config.local.json 未进 git（check-ignore + 暂存区计数 0）
 - 选题池：80 / 130，待用 50；下一篇 `license-lost-reissue`「上海注册公司执照丢了怎么补办」
 - 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
+
+## 2026-12-29（第 80 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；本篇零 error 零 warning）
+- 选题：`license-lost-reissue`，core「上海注册公司执照丢了怎么补办」，簇 process（第 16 篇），角度「执照遗失补办流程」
+- 产出：`_content/license-lost-reissue.md`，8 H2（全程避开主词），2 张对照表，4 个引用块，7 条 FAQ，文末 MLA 式公开资料与「可验证事实与操作建议的区分」
+- 指标：`_len`=3899，中文 3392 字，主词正文命中 **3 次**，密度 **0.462%**（0.3–0.6 理想带）；seo_title 15 / desc 62 合规
+- 定稿：初稿 `_len`=4634 / 2 次 0.259%（破下限）→ 压缩篇幅并在第七节补 1 次自然落位 → 0.462%
+- 事实核验：条例第 15/18/22/36/37 条、实施细则第 16/17/23 条、上海一网通办「增发、补发公司及分公司营业执照」事项页与申请书空白表格、市监局 2022/2026 两条咨询答复；登报口径按「法定须公示系统声明作废，报纸公告样张标为非必要、是否需提供以登记机关当前要求为准」表述，未写死
+- 部署：Cloudflare Pages ✅ `https://f069530f.shanghaizhucegongsi.pages.dev`（API Token，Uploaded 95 files/3.55s）
+- 线上核验（比对 title 而非状态码）：主域与 pages.dev `/articles/license-lost-reissue/` 均返回自身 title；`/articles/zzz-not-exist/` 返回首页 title → 确认上线
+- 提交：`d318df0` 已推送 main（99 files changed）；config.local.json 未进 git（暂存区计数 0）
+- 选题池：81 / 130，待用 49；下一篇 `articles-notarization`「上海注册公司章程需要公证吗」（簇 material）
+- 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
