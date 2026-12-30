@@ -760,7 +760,8 @@
       "core": "上海注册公司股东异地怎么签字",
       "slug": "shareholder-remote-sign",
       "angle": "异地股东电子签名操作",
-      "status": "未用"
+      "status": "已用",
+      "used_date": "2026-12-31"
     },
     {
       "id": 84,
