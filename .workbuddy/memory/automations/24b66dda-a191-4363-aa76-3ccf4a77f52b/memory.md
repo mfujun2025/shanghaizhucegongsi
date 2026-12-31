@@ -1102,3 +1102,17 @@
 - 提交：本地 `25ad15e` 已提交（99 files changed）；**push 失败**：remote 内嵌 token 与 `.git-credentials` 的 gho_ token 均 403「You must verify your email address」——账号级邮箱验证限制（与 12-09、12-17 同款，12-10 曾自动恢复过）。本地提交完好，待老孟在 GitHub Settings→Emails 完成邮箱验证后 `git push origin HEAD` 即可
 - 选题池：82 / 130，待用 48；下一篇待 `daily_publish.py next` 输出
 - 备注：config.local.json 未进 git（暂存区 grep 计数 0）；自检报 4 个导航页字数偏低属正常；校验 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
+
+## 2026-12-31（第 82 次执行）
+- 状态：✅ 全流程一次通过（校验/构建/自检/打包/部署/线上核验/提交推送；本篇零 error 零 warning）
+- 选题：`shareholder-remote-sign`，core「上海注册公司股东异地怎么签字」，簇 material（第 12 篇），角度「异地股东电子签名操作」
+- 产出：`_content/shareholder-remote-sign.md`，8 H2 / 3 张对照表 / 4 个引用块 / 7 条 FAQ
+- 指标：`_len`=2551，主词「上海注册公司」正文命中 **2 次**，密度 **0.470%**（0.3–0.6 理想带）；seo_title 18 / desc 73 合规
+- 定稿：初稿 3 次 0.703%（超 0.6% 上限）→ 收尾段「上海注册公司股东异地怎么签字」改成「远程签字这件事」→ 2 次 0.470%
+- 落位：首段 core 1 + FAQ 首问 core 1；H2 全程避开主词；无内链（同簇多为材料类无强关联）
+- 同簇防撞车：与 `id-original-required`（身份证要不要原件）、`articles-notarization`（章程要不要公证）切分——本篇专讲「远程签字这件事本身：境内四步 + 境外港澳台走哪条线 + 卡住排查 + 签完之后接着做什么」
+- 部署：Cloudflare Pages ✅ `https://7d434670.shanghaizhucegongsi.pages.dev`（API Token，Uploaded 97 files/3.18s）
+- 线上核验：pages.dev 与主域 `xn--fhq55fzcr6i6s1crya.com/articles/shareholder-remote-sign/` 均返回自身 title；对照 `/articles/zzz-not-exist/` 返回首页 title
+- 提交：`8dc6d29` 已推送 main（99 files changed，含补提交上一轮遗留 `.workbuddy/memory/2026-12-30.md`）；`39a3b9a` 补提交日志
+- 选题池：83 / 130，待用 47；下一篇 `supervisor-family`「上海注册公司监事可以由家人担任吗」（簇 material）
+- 备注：校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断；config.local.json 未进 git；自检报 4 个导航页字数偏低属正常
