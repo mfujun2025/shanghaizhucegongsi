@@ -1116,3 +1116,18 @@
 - 提交：`8dc6d29` 已推送 main（99 files changed，含补提交上一轮遗留 `.workbuddy/memory/2026-12-30.md`）；`39a3b9a` 补提交日志
 - 选题池：83 / 130，待用 47；下一篇 `supervisor-family`「上海注册公司监事可以由家人担任吗」（簇 material）
 - 备注：校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断；config.local.json 未进 git；自检报 4 个导航页字数偏低属正常
+
+## 2027-01-01（第 83 次执行）
+- 状态：✅ 全流程一次通过（写稿/校验/构建/自检/打包/部署/线上核验/提交推送；本篇零 error 零 warning）
+- 选题：`supervisor-family`，core「上海注册公司监事可以由家人担任吗」，簇 material（第 13 篇），角度「监事人选的合规要求」
+- 产出：`_content/supervisor-family.md`，8 H2 / 2 张对照表 / 3 个引用块 / 7 条 FAQ；中文字 3602，`_len`=4248
+- 指标：主词正文命中 **3 次**，密度 **0.424%**（0.3–0.6 理想带）；seo_title 21 / desc 64 合规
+- 定稿：初稿 4169 字 / 2 次 0.244%（破 0.3% 下限）→ 压缩篇幅并在第八节补 1 次自然落位 → 0.424%
+- 落位：首段 core 1 + 第八节 1 + FAQ 首问 core 1；H2 全程避开主词，内链锚文本用长尾变体
+- 同簇防撞车：与 `supervisor-role`（监事人数三档设置）切分——本篇只讲「家人能否出任」的三道关（消极资格 / 兼任禁令 / 关联交易程序）
+- 事实核验（比对官方原文）：《公司法》（2023 修订）第 10/22/69/76/77/78/83/180/182/186/188/265 条；《市场主体登记管理条例》第 9(四)/15/17/29 条；《民法典》第 1045 条。全文无具体金额、未点名任何代办机构/园区/银行
+- 部署：Cloudflare Pages ✅ `https://9abfa53f.shanghaizhucegongsi.pages.dev`（API Token，Uploaded 98 files/3.15s）
+- 线上核验（比对 title 而非状态码）：pages.dev 与主域 `/articles/supervisor-family/` 均返回自身 title；对照 `/articles/zzz-not-exist/` 返回「页面不存在」title
+- 提交：`59be5fa` 已推送 main（`39a3b9a..59be5fa`，101 files changed，含补提交自动化 memory.md 历史改动）；config.local.json 未进 git（暂存区 grep 计数 0）
+- 选题池：84 / 130，待用 46；下一篇 `capital-how-much`「上海注册公司注册资本写多少合适」
+- 备注：自检报 4 个导航页字数偏低属正常；校验仅 1 项历史稿 `tax-registration-process.md` desc 81 字提示，不阻断
